@@ -1,0 +1,19 @@
+# Node/React
+node_modules/
+dist/
+.eslintcache
+
+# Python/FastAPI
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment Variables (Crucial to hide your API Keys)
+.env
+backend/.env
+frontend/.env
+
+# OS Files
+.DS_Store
+README.md

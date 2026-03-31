@@ -1,0 +1,5 @@
+/* Empty index.css to avoid vite defaults clashing with App.css */
+body {
+  margin: 0;
+  padding: 0;
+}
